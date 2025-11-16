@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DCA Calculator — Static Preview</title>
+  <!-- React UMD -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Babel for in-browser JSX transform (only for quick preview, NOT for production) -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <style>
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f3f4f6; padding: 20px; }
+    /* Small fix for monospace column width */
+    .mono-col { width: 10.5rem; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- App code (JSX) -->
+  <script type="text/babel" data-presets="react">
+  // The app.jsx file is loaded here for convenience. You can also include it as a separate file.
+  </script>
+
+  <!-- Load app.jsx separately to keep index small -->
+  <script type="text/babel" src="app.jsx" data-presets="react"></script>
+
+  <script type="text/babel">
+    // Mount the app
+    const root = document.getElementById('root');
+    ReactDOM.createRoot(root).render(<DcaCalculatorCanvasApp />);
+  </script>
+</body>
+</html>
